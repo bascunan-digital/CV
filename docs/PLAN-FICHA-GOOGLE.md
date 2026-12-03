@@ -12,7 +12,7 @@
 | Zona de atención | Valparaíso y Viña del Mar, Chile (remoto también en EE.UU.) |
 | Teléfono | +56 9 6366 0958 |
 | Correo | hola@bascunan.digital |
-| Horario (en la ficha actual) | Lunes a domingo, 9:00–20:00 — **⚠️ revisar**: son 7 días iguales, poco común para un freelancer; confirmar si es real o ajustar a algo más conservador (ver sección 7) |
+| Horario (confirmado) | Lunes a viernes, 9:00–18:00 (pendiente de reflejar en la ficha de Google, ver sección 7) |
 | Web | https://www.bascunan.digital |
 | Ficha de Google Business Profile | Activa y administrada por Alonso ("Administras este Perfil de Negocio" ✓) |
 | Reseñas actuales | **0** — motivo verificado: ningún proyecto tiene entrega 100% cerrada todavía (los 6 casos del portafolio están en curso) |
@@ -111,7 +111,7 @@ Mensaje para pedir reseña (sin regalos ni descuentos a cambio, como pide tu pro
 
 ## 7. Lo que falta y depende de ti
 
-1. **Confirmar o corregir el horario** de la ficha (hoy dice 7 días, 9–20h — ¿es correcto?).
+1. **Actualizar el horario en la ficha de Google** a L-V 9:00–18:00 (ya confirmado, falta aplicarlo — ver pasos abajo).
 2. **Agregar fotos reales** a la ficha (Google lo pide explícitamente como "Punto fuerte del perfil" incompleto) — puede ser tuya trabajando, tu logo, capturas de proyectos.
 3. **Confirmar la tabla de competidores** abriendo tú mismo Google Maps (yo no tengo acceso directo) y anotando nombres, notas y cantidad de reseñas reales.
 4. **Decidir sobre Waze/ferias/auspicios** — no encontré canales de alta verificados para esto sin que me confirmes detalles reales (¿participas de alguna feria o evento de la zona?).
