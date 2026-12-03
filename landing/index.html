@@ -3,11 +3,16 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Diseño y desarrollo de sitios web en Valparaíso | bascunan.digital</title>
+  <title>Diseño y desarrollo web en Valparaíso | bascunan.digital</title>
   <meta name="description" content="Diseño y desarrollo de sitios web a medida en Valparaíso y Viña del Mar. Listos en días, editables por ti. Cotiza en 2 minutos." />
   <link rel="canonical" href="https://www.bascunan.digital/" />
   <meta name="robots" content="index, follow" />
   <meta name="publisher" content="bascunan.digital" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <!-- El hosting sirve archivos estáticos directo por nginx y no aplica .htaccess, así que las cabeceras de
+       seguridad reales (HSTS, X-Frame-Options, X-Content-Type-Options, Permissions-Policy) deben configurarse
+       en el panel del hosting o con un proxy como Cloudflare; por meta tag solo es posible lo de arriba y el CSP de abajo. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; img-src 'self' data: https:; font-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://www.clarity.ms https://connect.facebook.net; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com https://stats.g.doubleclick.net https://www.google.com https://www.clarity.ms https://*.clarity.ms https://connect.facebook.net; frame-src https://www.googletagmanager.com" />
   <meta name="theme-color" content="#2B44FF" />
   <!-- Verificación de Search Console y Bing Webmaster Tools: pega aquí el código de cada panel (ver README) -->
   <meta name="google-site-verification" content="" />
