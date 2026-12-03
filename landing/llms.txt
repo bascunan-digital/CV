@@ -2,29 +2,19 @@
 
 > Diseño y desarrollo de sitios web a medida, hechos por Alonso Bascuñán Loyola (diseñador UX/UI y desarrollador front-end), con base en Valparaíso y Viña del Mar, Chile. Atiende clientes en Chile y Estados Unidos.
 
-Alonso diseña y programa sitios web a medida —no plantillas— que llenan la agenda de sus clientes por WhatsApp. Cada sitio queda 100% autoadministrable: el cliente edita textos, fotos, productos y servicios desde un panel propio, sin tocar código.
-
-## Servicios
-- Diseño UX/UI e identidad de marca.
-- Desarrollo de sitios web a medida (HTML/CSS/JS, WordPress con paneles personalizados en ACF/CPT, o plataformas propias cuando el proyecto lo requiere).
-- Tiendas online (WooCommerce) con reglas de negocio a medida (ofertas, precios fijos, envíos).
-- Integraciones a medida, como sincronización bilateral de calendarios de reservas (ej. con Booking.com).
-- Cotizador de precios en línea y diagnóstico gratuito de sitios existentes.
-
-## Cómo cotiza
-Precios cerrados por proyecto, no por hora. El cotizador en https://www.bascunan.digital/#constructor da una estimación real antes de cualquier llamada; el precio final se confirma por escrito tras una llamada de 15 minutos.
-
-## Diferenciador frente a Wix, Canva o IA genérica
-Las plataformas gratuitas o generadas por IA sirven para probar una idea, pero no suelen resolver necesidades reales de negocio (reservas, catálogos, paneles propios) ni diferenciarse visualmente. Alonso construye el sitio a la medida exacta del negocio, y el cliente igual puede editarlo solo después de la entrega.
-
-## Casos reales en producción
-Ver https://www.bascunan.digital/#trabajos — incluye identidad de marca, WordPress, WooCommerce y plataformas a medida para clientes reales en Chile (artista visual, portal inmobiliario nacional, tienda online, clínica de dermoestética, cabañas de turismo, kinesiología).
-
-## Contacto
-WhatsApp: +56 9 6366 0958 · Correo: hola@bascunan.digital · https://www.bascunan.digital
+Alonso diseña y programa sitios web a medida —no plantillas— que llenan la agenda de sus clientes por WhatsApp. Cada sitio queda 100% autoadministrable: el cliente edita textos, fotos, productos y servicios desde un panel propio, sin tocar código. Trabaja con precios cerrados por proyecto, no por hora. Frente a Wix, Canva o generadores con IA, la diferencia es que el sitio se construye a la medida exacta del negocio (reservas, catálogos, paneles propios) y el cliente igual queda editándolo solo.
 
 ## Páginas
-- https://www.bascunan.digital/ — sitio principal
-- https://www.bascunan.digital/cv.html — currículum de Alonso Bascuñán
-- https://www.bascunan.digital/privacidad.html — política de privacidad
-- https://www.bascunan.digital/terminos.html — términos de servicio
+- [Inicio](https://www.bascunan.digital/): servicios, cotizador de precios en línea y diagnóstico gratuito de sitios existentes.
+- [Casos de éxito](https://www.bascunan.digital/#trabajos): proyectos reales en producción con identidad de marca, WordPress, WooCommerce y plataformas a medida, para clientes en Chile (artista visual, portal inmobiliario nacional, tienda online, clínica de dermoestética, cabañas de turismo, kinesiología).
+- [Preguntas frecuentes](https://www.bascunan.digital/#faq): precios, plazos, autoadministración y diferencias entre página/sitio web, Wix/Canva/IA y contratar a un desarrollador.
+- [CV de Alonso Bascuñán](https://www.bascunan.digital/cv.html): currículum completo.
+- [Política de privacidad](https://www.bascunan.digital/privacidad.html)
+- [Términos de servicio](https://www.bascunan.digital/terminos.html)
+
+## Contacto
+- [WhatsApp](https://wa.me/56963660958): +56 9 6366 0958, respuesta personal, no automatizada.
+- [Correo](mailto:hola@bascunan.digital): hola@bascunan.digital
+
+## Optional
+- [Portal de clientes](https://www.bascunan.digital/portal.html): seguimiento de proyectos en curso para clientes activos.
